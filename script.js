@@ -33,6 +33,17 @@ if ('IntersectionObserver' in window) {
   links.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
 }
 
+/* munculkan elemen sekali saat pertama terlihat */
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!calm && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => {
+      if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+    });
+  });
+  $$('.head, .proj, .step, .cert, .contact .wrap > *').forEach((el) => { el.classList.add('rv'); io.observe(el); });
+}
+
 /* saring project per kategori */
 const cards = $$('.proj');
 $$('.filter').forEach((btn) => {
@@ -40,5 +51,6 @@ $$('.filter').forEach((btn) => {
     $$('.filter').forEach((b) => { b.classList.toggle('is-on', b === btn); b.setAttribute('aria-pressed', b === btn); });
     const cat = btn.dataset.filter;
     cards.forEach((c) => { c.hidden = cat !== 'all' && c.dataset.cat !== cat; });
+    if (!calm) cards.filter((c) => !c.hidden && c.classList.contains('is-in')).forEach((c) => c.animate([{ opacity: 0 }, { opacity: 1 }], 250));
   });
 });

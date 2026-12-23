@@ -163,7 +163,7 @@ main > section + section > .wrap { border-top: 1px solid var(--line); padding-to
 .socials a { color: var(--text); text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .socials a:hover { color: var(--faint); }
 
-/* ---------- gerak halus: hanya perubahan warna saat kursor diarahkan ---------- */
+/* ---------- perubahan warna saat kursor diarahkan ---------- */
 .step__card:hover { border-color: #BDBDBD; }
 a, .btn, .filter, .step__card, .cert a { transition: color .15s, background-color .15s, border-color .15s; }
 
@@ -195,5 +195,47 @@ a, .btn, .filter, .step__card, .cert a { transition: color .15s, background-colo
   .skills { grid-template-columns: 1fr 1fr; row-gap: 16px; }
   .certgrid { grid-template-columns: 1fr; }
   .cert, .cert--wide { grid-column: 1 / -1; }
+}
+
+/* ---------- animasi halus: sekali jalan, mati bila pengunjung memilih "kurangi gerakan" ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes up { from { opacity: 0; transform: translateY(14px); } }
+  @keyframes fade { from { opacity: 0; } }
+  @keyframes pop { from { opacity: 0; transform: scale(.7); } }
+  @keyframes from-left { from { opacity: 0; transform: translateX(-16px); } }
+  @keyframes from-right { from { opacity: 0; transform: translateX(16px); } }
+
+  /* halaman pertama */
+  .cover__intro > * { animation: up .55s ease-out backwards; }
+  .cover__intro > :nth-child(2) { animation-delay: .07s; }
+  .cover__intro > :nth-child(3) { animation-delay: .14s; }
+  .cover__intro > :nth-child(4) { animation-delay: .21s; }
+  .cover__intro > :nth-child(n+5) { animation-delay: .28s; }
+  .cover__photo { animation: fade .8s ease-out .1s backwards; }
+
+  /* muncul saat digulir (kelas rv dipasang oleh script.js) */
+  .rv { opacity: 0; }
+  .rv.is-in { opacity: 1; animation: up .55s ease-out backwards; }
+  .proj.is-in:nth-child(even), .step.is-in:nth-child(even) { animation-delay: .08s; }
+
+  /* ilustrasi project */
+  .is-in .fig__houses svg { animation: pop .35s ease-out backwards; }
+  .is-in .fig__steps li { animation: from-left .4s ease-out backwards; }
+  .is-in .fig__houses svg:nth-child(1), .is-in .fig__steps li:nth-child(1) { animation-delay: .3s; }
+  .is-in .fig__houses svg:nth-child(2), .is-in .fig__steps li:nth-child(2) { animation-delay: .42s; }
+  .is-in .fig__houses svg:nth-child(3), .is-in .fig__steps li:nth-child(3) { animation-delay: .54s; }
+  .is-in .fig__houses svg:nth-child(4), .is-in .fig__steps li:nth-child(4) { animation-delay: .66s; }
+  .is-in .fig__swap p:first-child { animation: from-left .5s ease-out .3s backwards; }
+  .is-in .fig__swap p:last-child { animation: from-right .5s ease-out .3s backwards; }
+
+  /* saat kursor diarahkan */
+  .proj__media > img, .cert__img img { transition: transform .4s ease-out; }
+  .cert__img { overflow: hidden; }
+  @media (hover: hover) {
+    .proj__media:not(.proj__media--phones):hover > img, .cert a:hover img { transform: scale(1.025); }
+    .proj__media--phones > img:hover { transform: translateY(-6px); }
+    .btn:hover { transform: translateY(-2px); }
+  }
+  .btn { transition: color .15s, background-color .15s, border-color .15s, transform .2s ease-out; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
