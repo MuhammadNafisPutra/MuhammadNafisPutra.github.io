@@ -34,13 +34,11 @@ if ('IntersectionObserver' in window) {
 }
 
 /* saring project per kategori */
-const grid = $('.grid');
 const cards = $$('.proj');
 $$('.filter').forEach((btn) => {
   btn.addEventListener('click', () => {
     $$('.filter').forEach((b) => { b.classList.toggle('is-on', b === btn); b.setAttribute('aria-pressed', b === btn); });
     const cat = btn.dataset.filter;
     cards.forEach((c) => { c.hidden = cat !== 'all' && c.dataset.cat !== cat; });
-    grid.classList.toggle('is-filtered', cat !== 'all');
   });
 });

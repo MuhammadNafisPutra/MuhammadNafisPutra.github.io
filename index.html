@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202612091">
+  <link rel="stylesheet" href="style.css?v=20261223">
   </head>
 <body>
 
@@ -91,50 +91,93 @@
 
       <ul class="grid">
 
-        <!-- 01 ScentApp -->
-        <li class="proj proj--main" data-cat="app" id="p-scent">
+        <li class="proj" data-cat="app" id="p-scent">
           <figure class="proj__media proj__media--phones">
-            <img src="assets/img/scent-penjualan.webp" width="520" height="1156" loading="lazy" alt="ScentApp: halaman penjual berisi pendapatan dan pesanan masuk">
-            <img src="assets/img/scent-pencarian.webp" width="520" height="1156" loading="lazy" alt="ScentApp: pencarian parfum dengan filter profil aroma">
-            <img src="assets/img/scent-pengiriman.webp" width="520" height="1156" loading="lazy" alt="ScentApp: pilihan kurir dan metode pembayaran">
+            <img src="assets/img/scent-pencarian.webp?v=2" width="520" height="1156" loading="lazy" alt="ScentApp: mencari parfum berdasarkan profil aroma">
+            <img src="assets/img/scent-pengiriman.webp?v=2" width="520" height="1156" loading="lazy" alt="ScentApp: memilih kurir dan cara bayar">
+            <img src="assets/img/scent-konfirmasi.webp?v=2" width="520" height="1156" loading="lazy" alt="ScentApp: pesanan berhasil ditempatkan">
           </figure>
           <div class="proj__body">
-            <p class="mono proj__meta">Android · Pemrograman Mobile · 2026 · Tim 2 orang</p>
+            <p class="proj__meta">Aplikasi Android · 2026 · Tim 2 orang</p>
             <h3>ScentApp</h3>
-            <p>Marketplace parfum. Pembeli mencari wangi berdasarkan <em>notes</em> aroma, belanja lewat keranjang, mengunggah bukti transfer, dan melacak resi. Stok berubah di layar saat itu juga lewat Firestore.</p>
-            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li><li>Room</li><li>Firebase</li></ul>
-            <div class="links"><a class="link" href="https://github.com/MuhammadNafisPutra/SCENT" target="_blank" rel="noopener">Lihat kode</a></div>
-          </div>
-        </li>
-
-        <!-- 02 Bangunan -->
-        <li class="proj proj--main" data-cat="data" id="p-bangunan">
-          <figure class="proj__media">
-            <img src="assets/img/bangunan.webp" width="1200" height="980" loading="lazy" alt="Poster analisis kondisi bangunan Kota Banjarmasin: 148 dari 193 bangunan rusak yang masih dihuni berdinding kayu">
-          </figure>
-          <div class="proj__body">
-            <p class="mono proj__meta">Visualisasi data · UAS Visualisasi Data · 2026</p>
-            <h3>Kondisi Bangunan Banjarmasin</h3>
-            <p>Survei lapangan 1.016 bangunan di lima kecamatan, diolah menjadi dashboard, peta 3D interaktif, dan poster A3. Temuan utamanya: 148 dari 193 bangunan rusak yang masih dihuni berdinding kayu.</p>
-            <ul class="tags"><li>Python</li><li>pandas</li><li>Plotly</li><li>Streamlit</li><li>MapLibre GL</li></ul>
+            <p class="proj__what">Aplikasi jual beli parfum</p>
+            <p class="proj__desc">Pembeli mencari parfum berdasarkan aromanya, memesan, lalu melacak kirimannya. Penjual mengelola produk dan pesanan di aplikasi yang sama.</p>
+            <p class="proj__tech">Dibuat dengan Kotlin, Jetpack Compose, Firebase, Room</p>
             <div class="links">
-              <a class="link" href="https://dashboard-bangunan-banjarmasin.streamlit.app/" target="_blank" rel="noopener">Dashboard</a>
-              <a class="link" href="https://muhammadnafisputra.github.io/visualisasi-data-bangunan/peta-3d/" target="_blank" rel="noopener">Peta 3D</a>
-              <a class="link" href="https://github.com/MuhammadNafisPutra/visualisasi-data-bangunan" target="_blank" rel="noopener">Kode</a>
+              <a class="link" href="https://github.com/MuhammadNafisPutra/SCENT" target="_blank" rel="noopener" aria-label="Lihat kode: ScentApp">Lihat kode</a>
             </div>
           </div>
         </li>
 
-        <!-- 03 FitZone -->
-        <li class="proj proj--wide" data-cat="data" id="p-fitzone">
-          <figure class="proj__media">
-            <img src="assets/img/fitzone.webp" width="1440" height="920" loading="lazy" alt="Dashboard FitZone halaman Ringkasan Eksekutif: 973 member, rata-rata lemak tubuh 25 persen, dan grafik lemak tubuh menurut frekuensi latihan">
+        <li class="proj" data-cat="web" id="p-inval">
+          <figure class="proj__media proj__media--phones">
+            <img src="assets/img/inval-lukis.webp?v=2" width="420" height="900" loading="lazy" alt="Undangan pernikahan Dimas dan Ayu bertema pendopo">
+            <img src="assets/img/inval-mawar.webp?v=2" width="420" height="900" loading="lazy" alt="Undangan pernikahan Raka dan Nadia bertema taman mawar">
+            <img src="assets/img/inval-noir.webp?v=2" width="420" height="900" loading="lazy" alt="Undangan ulang tahun Alya bertema hitam dan emas">
           </figure>
           <div class="proj__body">
-            <p class="mono proj__meta">Big data · UAS Kecerdasan Bisnis · 2026</p>
+            <p class="proj__meta">Website · 2026</p>
+            <h3>Inval</h3>
+            <p class="proj__what">Layanan undangan digital</p>
+            <p class="proj__desc">Undangan online untuk pernikahan, khitanan, ulang tahun, dan aqiqah. Setiap tamu menerima tautan dengan namanya sendiri. Tersedia lima tema.</p>
+            <p class="proj__tech">Dibuat dengan HTML, CSS, JavaScript, Cloudflare Pages</p>
+            <div class="links">
+              <a class="link" href="https://inval.pages.dev/" target="_blank" rel="noopener" aria-label="Buka situs: Inval">Buka situs</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="proj" data-cat="web" id="p-pains">
+          <figure class="proj__media">
+            <img src="assets/img/pains.webp?v=2" width="1030" height="644" loading="lazy" alt="Halaman depan Pains: Coba warnanya di dinding sebelum membeli cat">
+          </figure>
+          <div class="proj__body">
+            <p class="proj__meta">Website · 2026</p>
+            <h3>Pains</h3>
+            <p class="proj__what">Katalog warna cat untuk toko bangunan</p>
+            <p class="proj__desc">Pilih dari 61 warna, lalu coba langsung di foto ruangan sendiri: klik dindingnya dan warnanya berganti. Setiap warna punya kode untuk ditunjukkan ke penjual.</p>
+            <p class="proj__tech">Dibuat dengan Laravel, Tailwind CSS, JavaScript Canvas</p>
+            <div class="links">
+              <a class="link" href="https://muhammadnafisputra.github.io/pains-web/" target="_blank" rel="noopener" aria-label="Buka situs: Pains">Buka situs</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="proj" data-cat="data" id="p-bangunan">
+          <figure class="proj__media fig">
+            <div class="fig__houses" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M4 19 20 5l16 14v16H4Z"/></svg><svg viewBox="0 0 40 40"><path d="M4 19 20 5l16 14v16H4Z"/></svg><svg viewBox="0 0 40 40"><path d="M4 19 20 5l16 14v16H4Z"/></svg><svg viewBox="0 0 40 40" class="is-empty"><path d="M4 19 20 5l16 14v16H4Z"/></svg></div>
+            <p class="fig__big">3 dari 4</p>
+            <p class="fig__note">bangunan rusak yang masih dihuni ternyata berdinding kayu</p>
+          </figure>
+          <div class="proj__body">
+            <p class="proj__meta">Visualisasi data · 2026</p>
+            <h3>Kondisi Bangunan Banjarmasin</h3>
+            <p class="proj__what">Peta dan analisis bangunan rusak di Banjarmasin</p>
+            <p class="proj__desc">Data survei 1.016 bangunan di lima kecamatan, diolah menjadi peta 3D, dashboard, dan poster. Hasilnya, 148 dari 193 bangunan rusak yang masih dihuni berdinding kayu.</p>
+            <p class="proj__tech">Dibuat dengan Python, pandas, Streamlit, MapLibre GL</p>
+            <div class="links">
+              <a class="link" href="https://muhammadnafisputra.github.io/visualisasi-data-bangunan/peta-3d/" target="_blank" rel="noopener" aria-label="Peta 3D: Kondisi Bangunan Banjarmasin">Peta 3D</a>
+              <a class="link" href="https://dashboard-bangunan-banjarmasin.streamlit.app/" target="_blank" rel="noopener" aria-label="Dashboard: Kondisi Bangunan Banjarmasin">Dashboard</a>
+              <a class="link" href="https://github.com/MuhammadNafisPutra/visualisasi-data-bangunan" target="_blank" rel="noopener" aria-label="Lihat kode: Kondisi Bangunan Banjarmasin">Lihat kode</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="proj" data-cat="data" id="p-fitzone">
+          <figure class="proj__media fig">
+            <ol class="fig__steps">
+              <li><b>Kumpulkan</b><span>data member gym dan data WHO</span></li>
+              <li><b>Periksa</b><span>data yang salah ditolak</span></li>
+              <li><b>Simpan</b><span>rapi di satu gudang data</span></li>
+              <li><b>Sajikan</b><span>laporan untuk pengelola gym</span></li>
+            </ol>
+          </figure>
+          <div class="proj__body">
+            <p class="proj__meta">Pengolahan data · 2026</p>
             <h3>FitZone Data Warehouse</h3>
-            <p>Sistem BI untuk jaringan gym fiktif PT FitZone Nusantara: dashboard enam halaman yang menjawab pertanyaan bisnis, dengan data warehouse yang saya bangun dari nol di baliknya.</p>
-            <ul class="tags"><li>Python</li><li>Apache Airflow</li><li>PostgreSQL</li><li>Streamlit</li><li>Docker</li></ul>
+            <p class="proj__what">Sistem laporan otomatis untuk jaringan gym</p>
+            <p class="proj__desc">Data yang tersebar dikumpulkan, diperiksa, dan disusun otomatis menjadi laporan enam halaman. Dibuat untuk perusahaan gym fiktif, PT FitZone Nusantara.</p>
+            <p class="proj__tech">Dibuat dengan Python, Apache Airflow, PostgreSQL, Docker</p>
             <details class="dw">
               <summary>Cara saya membangun data warehouse-nya</summary>
               <ol>
@@ -147,108 +190,90 @@
               </ol>
             </details>
             <div class="links">
-              <a class="link" href="https://github.com/MuhammadNafisPutra/KecerdasanBisnis" target="_blank" rel="noopener">Lihat kode</a>
-              <a class="link" href="https://github.com/MuhammadNafisPutra/KecerdasanBisnis/blob/main/docs/gambar/e24_star_schema.png" target="_blank" rel="noopener">Star schema</a>
+              <a class="link" href="https://github.com/MuhammadNafisPutra/KecerdasanBisnis" target="_blank" rel="noopener" aria-label="Lihat kode: FitZone Data Warehouse">Lihat kode</a>
+              <a class="link" href="https://github.com/MuhammadNafisPutra/KecerdasanBisnis/blob/main/docs/gambar/e24_star_schema.png" target="_blank" rel="noopener" aria-label="Star schema: FitZone Data Warehouse">Star schema</a>
             </div>
           </div>
         </li>
 
-        <!-- 04 CommitIn -->
-        <li class="proj proj--main" data-cat="web" id="p-commitin">
-          <figure class="proj__media">
-            <img src="assets/img/commitin-pelamar.webp" width="1440" height="900" loading="lazy" alt="CommitIn: dashboard pelamar dengan status lamaran dan jadwal wawancara">
+        <li class="proj" data-cat="app" id="p-barter">
+          <figure class="proj__media fig">
+            <div class="fig__swap">
+              <p><small>Saya bisa</small><b>Desain logo dan poster</b></p>
+              <span>ditukar dengan</span>
+              <p><small>Saya butuh</small><b>Editor video dokumentasi</b></p>
+            </div>
           </figure>
           <div class="proj__body">
-            <p class="mono proj__meta">Web · UAS Pemrograman Web · 2026</p>
-            <h3>CommitIn</h3>
-            <p>Prototipe platform rekrutmen kepanitiaan kampus: mahasiswa mencari lowongan BEM, HIMA, dan panitia acara, lalu memantau lamarannya tahap demi tahap.</p>
-            <ul class="tags"><li>Laravel 12</li><li>Blade</li><li>Tailwind CSS</li></ul>
-            <div class="links"><a class="link" href="https://github.com/MuhammadNafisPutra/CommitIn" target="_blank" rel="noopener">Lihat kode</a></div>
-          </div>
-        </li>
-
-        <!-- 05 BarterSkill -->
-        <li class="proj proj--main" data-cat="app" id="p-barter">
-          <figure class="proj__media">
-            <img src="assets/img/barterskill.webp" width="1440" height="900" loading="lazy" alt="BarterSkill: dashboard berisi postingan Offer dan Request keahlian">
-          </figure>
-          <div class="proj__body">
-            <p class="mono proj__meta">Desktop · UAS Pemrograman 2 · Des 2025</p>
+            <p class="proj__meta">Aplikasi desktop · 2025</p>
             <h3>BarterSkill</h3>
-            <p>Mahasiswa bertukar keahlian tanpa uang. Postingan berupa <em>Offer</em> atau <em>Request</em>, dan pemilik postingan menerima atau menolak tawaran barter.</p>
-            <ul class="tags"><li>Java</li><li>JavaFX</li><li>MySQL</li><li>Maven</li></ul>
-            <div class="links"><a class="link" href="https://github.com/MuhammadNafisPutra/BarterSkill" target="_blank" rel="noopener">Lihat kode</a></div>
+            <p class="proj__what">Tempat mahasiswa bertukar keahlian</p>
+            <p class="proj__desc">Tulis keahlian yang ditawarkan atau dicari, lalu ajukan barter tanpa uang. Pemilik postingan bisa menerima atau menolak tawaran.</p>
+            <p class="proj__tech">Dibuat dengan Java, JavaFX, MySQL</p>
+            <div class="links">
+              <a class="link" href="https://github.com/MuhammadNafisPutra/BarterSkill" target="_blank" rel="noopener" aria-label="Lihat kode: BarterSkill">Lihat kode</a>
+            </div>
           </div>
         </li>
 
-        <!-- 06 Pains -->
-        <li class="proj proj--main" data-cat="web" id="p-pains">
+        <li class="proj" data-cat="web" id="p-commitin">
           <figure class="proj__media">
-            <img src="assets/img/pains.webp" width="1440" height="900" loading="lazy" alt="Pains: katalog warna cat dengan kode unik per warna, dikelompokkan per kategori">
+            <img src="assets/img/commitin-lowongan.webp?v=2" width="800" height="500" loading="lazy" alt="CommitIn: dua lowongan kepanitiaan, Frontend Web Developer dan Creative Visual Designer">
           </figure>
           <div class="proj__body">
-            <p class="mono proj__meta">Web · Laravel · 2026</p>
-            <h3>Pains</h3>
-            <p>Katalog warna cat untuk toko bangunan di Banjarmasin. Pembeli memilih dari 61 warna yang masing-masing punya kode tetap, seperti <em>PNS-GRN-007</em>, lalu menyimpan favoritnya menjadi satu kode yang tinggal ditunjukkan ke sales.</p>
-            <p>Fitur visualisasinya mewarnai ulang dinding pada foto ruangan. Pengguna cukup mengklik dinding, dan area yang warnanya mirip dipilih otomatis dengan <em>flood fill</em>. Bayangan aslinya tetap dipertahankan, dan semuanya diproses di browser tanpa mengirim foto ke server.</p>
-            <ul class="tags"><li>Laravel 12</li><li>Blade</li><li>Tailwind CSS</li><li>JavaScript Canvas</li><li>SQLite</li></ul>
-            <div class="links"><a class="link" href="https://muhammadnafisputra.github.io/pains-web/" target="_blank" rel="noopener">Buka situs</a></div>
+            <p class="proj__meta">Prototipe website · 2026</p>
+            <h3>CommitIn</h3>
+            <p class="proj__what">Pencarian lowongan kepanitiaan kampus</p>
+            <p class="proj__desc">Mahasiswa mencari lowongan di BEM, himpunan, dan panitia acara, mendaftar, lalu memantau status lamarannya.</p>
+            <p class="proj__tech">Dibuat dengan Laravel, Blade, Tailwind CSS</p>
+            <div class="links">
+              <a class="link" href="https://github.com/MuhammadNafisPutra/CommitIn" target="_blank" rel="noopener" aria-label="Lihat kode: CommitIn">Lihat kode</a>
+            </div>
           </div>
         </li>
 
-        <!-- 07 Inval -->
-        <li class="proj proj--main" data-cat="web" id="p-inval">
-          <figure class="proj__media proj__media--phones">
-            <img src="assets/img/inval-lukis.webp" width="420" height="900" loading="lazy" alt="Inval: undangan pernikahan Dimas dan Ayu bertema lukisan pendopo dan gunung">
-            <img src="assets/img/inval-mawar.webp" width="420" height="900" loading="lazy" alt="Inval: undangan pernikahan Raka dan Nadia bertema taman mawar">
-            <img src="assets/img/inval-noir.webp" width="420" height="900" loading="lazy" alt="Inval: undangan sweet seventeen Alya bertema hitam dan emas">
+        <li class="proj" data-cat="design" id="p-priotify">
+          <figure class="proj__media">
+            <img src="assets/img/priotify.webp?v=2" width="1300" height="812" loading="lazy" alt="Halaman depan Priotify: Master Your Academy Chaos">
           </figure>
           <div class="proj__body">
-            <p class="mono proj__meta">Web · Undangan digital · 2026</p>
-            <h3>Inval</h3>
-            <p>Layanan undangan digital untuk pernikahan, khitanan, ulang tahun, dan aqiqah. Setiap tamu menerima tautan dengan namanya sendiri, dan pelanggan membuat tautan itu lewat kode akses. Ada lima tema bergaya ukiran dengan ilustrasi yang bergerak.</p>
-            <p>Saya membuat formulir admin untuk menyusun undangan tanpa menyentuh kode. Situsnya statis tanpa server dan dilayani CDN Cloudflare, jadi tetap ringan saat dibuka banyak tamu sekaligus.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Cloudflare Pages</li><li>Python</li></ul>
-            <div class="links"><a class="link" href="https://inval.pages.dev/" target="_blank" rel="noopener">Buka situs</a></div>
-          </div>
-        </li>
-
-        <!-- 08 Priotify -->
-        <li class="proj proj--small" data-cat="design" id="p-priotify">
-          <figure class="proj__media proj__media--swap">
-            <img src="assets/img/priotify.webp" width="1440" height="900" loading="lazy" alt="Priotify: landing page bertuliskan Master Your Academy Chaos">
-            <img src="assets/img/priotify-home.webp" width="1440" height="900" loading="lazy" alt="Priotify: dashboard progres harian dan tugas jatuh tempo">
-          </figure>
-          <div class="proj__body">
-            <p class="mono proj__meta">Desain UI · IMK · 2025</p>
+            <p class="proj__meta">Desain UI · 2025</p>
             <h3>Priotify</h3>
-            <p>Desain UI dan prototipe interaktif aplikasi pengatur prioritas belajar di Figma.</p>
+            <p class="proj__what">Desain aplikasi pengatur tugas kuliah</p>
+            <p class="proj__desc">Rancangan tampilan dan prototipe untuk mengatur tugas, jadwal, dan materi belajar di satu tempat.</p>
+            <p class="proj__tech">Dibuat dengan Figma</p>
           </div>
         </li>
 
-        <!-- 09 We Fly -->
-        <li class="proj proj--small" data-cat="web" id="p-wefly">
+        <li class="proj" data-cat="web" id="p-wefly">
           <figure class="proj__media">
-            <img src="assets/img/wefly.webp" width="1440" height="900" loading="lazy" alt="We Fly: hero dengan foto pesawat dan formulir pencarian penerbangan">
+            <img src="assets/img/wefly.webp?v=2" width="1220" height="762" loading="lazy" alt="We Fly: promo tiket ke Bandung, Lombok, dan Bali">
           </figure>
           <div class="proj__body">
-            <p class="mono proj__meta">Web · UAS Pemrograman Web · 2025</p>
+            <p class="proj__meta">Website · 2025</p>
             <h3>We Fly</h3>
-            <p>Situs pemesanan tiket pesawat dengan CSS yang ditulis sendiri.</p>
-            <div class="links"><a class="link" href="https://github.com/MuhammadNafisPutra/WeFly" target="_blank" rel="noopener">Lihat kode</a></div>
+            <p class="proj__what">Situs pemesanan tiket pesawat</p>
+            <p class="proj__desc">Pengunjung mencari penerbangan, melihat promo tujuan, dan mengisi formulir pemesanan.</p>
+            <p class="proj__tech">Dibuat dengan HTML, CSS, JavaScript</p>
+            <div class="links">
+              <a class="link" href="https://github.com/MuhammadNafisPutra/WeFly" target="_blank" rel="noopener" aria-label="Lihat kode: We Fly">Lihat kode</a>
+            </div>
           </div>
         </li>
 
-        <!-- 10 Mie Legenda -->
-        <li class="proj proj--small" data-cat="web" id="p-mie">
+        <li class="proj" data-cat="web" id="p-mie">
           <figure class="proj__media">
-            <img src="assets/img/mielegenda.webp" width="1440" height="900" loading="lazy" alt="Mie Legenda: hero dengan foto semangkuk mie ayam">
+            <img src="assets/img/mielegenda.webp?v=2" width="1080" height="675" loading="lazy" alt="Halaman depan Mie Legenda dengan foto semangkuk mie ayam">
           </figure>
           <div class="proj__body">
-            <p class="mono proj__meta">Web · UAS Kewirausahaan · 2025</p>
+            <p class="proj__meta">Website · 2025</p>
             <h3>Mie Legenda</h3>
-            <p>Landing page responsif usaha mie ayam, dengan pemesanan lewat WhatsApp.</p>
-            <div class="links"><a class="link" href="https://github.com/MuhammadNafisPutra/Mie-Legenda" target="_blank" rel="noopener">Lihat kode</a></div>
+            <p class="proj__what">Situs usaha mie ayam</p>
+            <p class="proj__desc">Menampilkan menu dan profil usaha. Pelanggan bisa memesan lewat formulir atau WhatsApp.</p>
+            <p class="proj__tech">Dibuat dengan HTML, Bootstrap, jQuery</p>
+            <div class="links">
+              <a class="link" href="https://github.com/MuhammadNafisPutra/Mie-Legenda" target="_blank" rel="noopener" aria-label="Lihat kode: Mie Legenda">Lihat kode</a>
+            </div>
           </div>
         </li>
       </ul>
@@ -370,6 +395,6 @@
 
 </main>
 
-<script src="script.js?v=202612091" defer></script>
+<script src="script.js?v=20261223" defer></script>
 </body>
 </html>
