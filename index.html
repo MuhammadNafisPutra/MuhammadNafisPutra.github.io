@@ -82,10 +82,10 @@
       </header>
 
       <div class="filters" role="group" aria-label="Saring project">
-        <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">Semua <sup>11</sup></button>
-        <button type="button" class="filter" data-filter="app" aria-pressed="false">Aplikasi <sup>2</sup></button>
+        <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">Semua <sup>16</sup></button>
+        <button type="button" class="filter" data-filter="app" aria-pressed="false">Aplikasi <sup>5</sup></button>
         <button type="button" class="filter" data-filter="data" aria-pressed="false">Data <sup>2</sup></button>
-        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web <sup>6</sup></button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web <sup>8</sup></button>
         <button type="button" class="filter" data-filter="design" aria-pressed="false">Desain <sup>1</sup></button>
       </div>
 
@@ -125,6 +125,32 @@
           </div>
         </li>
 
+        <li class="proj" data-cat="web" id="p-naturia">
+          <figure class="proj__media">
+            <img src="assets/img/naturia.webp" width="1236" height="773" loading="lazy" alt="Halaman depan Naturia: pelampung pemantau air di sungai dan kalimat Rumahmu memberi tahu sebelum jadi masalah">
+          </figure>
+          <div class="proj__body">
+            <p class="proj__meta">Website · 2026 · Belum diterbitkan</p>
+            <h3>Naturia</h3>
+            <p class="proj__what">Website perusahaan alat pemantau lingkungan</p>
+            <p class="proj__desc">Memperkenalkan delapan alat pemantau udara, tanah, sampah, dan air. Cara memasangnya diperagakan dalam 3D, dan pengunjung bisa menyusun paket untuk rumahnya. Perusahaan dan alatnya fiktif.</p>
+            <p class="proj__tech">Dibuat dengan Astro, TypeScript, Three.js, Blender</p>
+          </div>
+        </li>
+
+        <li class="proj" data-cat="app" id="p-juara">
+          <figure class="proj__media">
+            <img src="assets/img/juara-kampung.webp" width="1236" height="773" loading="lazy" alt="Juara Kampung: dua peserta balap karung melompat di lintasan kampung yang dihias umbul-umbul">
+          </figure>
+          <div class="proj__body">
+            <p class="proj__meta">Game 3D · 2026 · Belum dirilis</p>
+            <h3>Juara Kampung</h3>
+            <p class="proj__what">Game lomba 17 Agustus di browser</p>
+            <p class="proj__desc">Jelajahi kampung, lalu ikut balap karung, makan kerupuk, dan panjat pinang. Lawan bisa saling mengganggu, dan hadiahnya dipakai membeli perlengkapan.</p>
+            <p class="proj__tech">Dibuat dengan TypeScript, Three.js, Blender</p>
+          </div>
+        </li>
+
         <li class="proj" data-cat="web" id="p-inval">
           <figure class="proj__media proj__media--phones">
             <img src="assets/img/inval-lukis.webp?v=2" width="420" height="900" loading="lazy" alt="Undangan pernikahan Dimas dan Ayu bertema pendopo">
@@ -155,6 +181,40 @@
             <p class="proj__tech">Dibuat dengan Laravel, Tailwind CSS, JavaScript Canvas</p>
             <div class="links">
               <a class="link" href="https://muhammadnafisputra.github.io/pains-web/" target="_blank" rel="noopener" aria-label="Buka situs: Pains">Buka situs</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="proj" data-cat="web" id="p-photobooth">
+          <figure class="proj__media">
+            <img src="assets/img/photobooth.webp" width="1236" height="773" loading="lazy" alt="Halaman depan Photobooth: Empat pose, satu strip lucu, dengan deretan contoh bingkai foto">
+          </figure>
+          <div class="proj__body">
+            <p class="proj__meta">Website · 2026</p>
+            <h3>Photobooth</h3>
+            <p class="proj__what">Photobooth langsung dari browser</p>
+            <p class="proj__desc">Pilih satu dari dua belas bingkai, ambil empat foto otomatis, lalu unduh atau cetak hasilnya. Foto tidak pernah dikirim ke mana pun.</p>
+            <p class="proj__tech">Dibuat dengan Svelte, TypeScript, Cloudflare Pages</p>
+            <div class="links">
+              <a class="link" href="https://foob-photobooth.pages.dev/" target="_blank" rel="noopener" aria-label="Buka situs: Photobooth">Buka situs</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="proj" data-cat="app" id="p-gym">
+          <figure class="proj__media proj__media--phones">
+            <img src="assets/img/gym-latihan.webp" width="420" height="900" loading="lazy" alt="Gym Saya: pilihan latihan Chest, Pull, dan Shoulder">
+            <img src="assets/img/gym-beranda.webp" width="420" height="900" loading="lazy" alt="Gym Saya: sisa protein dan kalori hari ini">
+            <img src="assets/img/gym-progres.webp" width="420" height="900" loading="lazy" alt="Gym Saya: perkiraan berat badan dan target">
+          </figure>
+          <div class="proj__body">
+            <p class="proj__meta">Aplikasi web · 2026</p>
+            <h3>Gym Saya</h3>
+            <p class="proj__what">Catatan latihan, makan, dan berat badan</p>
+            <p class="proj__desc">Mencatat latihan di gym, menghitung protein dan kalori harian, lalu memperkirakan perubahan berat badan. Bisa dipakai tanpa internet, dan datanya hanya tersimpan di perangkat.</p>
+            <p class="proj__tech">Dibuat dengan Preact, TypeScript, Tailwind CSS, IndexedDB</p>
+            <div class="links">
+              <a class="link" href="https://muhammadnafisputra.github.io/gym-saya/" target="_blank" rel="noopener" aria-label="Buka aplikasi: Gym Saya">Buka aplikasi</a>
             </div>
           </div>
         </li>
@@ -202,6 +262,19 @@
               <a class="link" href="https://github.com/MuhammadNafisPutra/KecerdasanBisnis" target="_blank" rel="noopener" aria-label="Lihat kode: FitZone Data Warehouse">Lihat kode</a>
               <a class="link" href="https://github.com/MuhammadNafisPutra/KecerdasanBisnis/blob/main/docs/gambar/e24_star_schema.png" target="_blank" rel="noopener" aria-label="Star schema: FitZone Data Warehouse">Star schema</a>
             </div>
+          </div>
+        </li>
+
+        <li class="proj" data-cat="app" id="p-bloob">
+          <figure class="proj__media">
+            <img src="assets/img/bloob.webp" width="968" height="605" loading="lazy" alt="Rancangan panel Bloob yang terbuka di tepi atas layar Windows">
+          </figure>
+          <div class="proj__body">
+            <p class="proj__meta">Program Windows · 2026 · Dipakai pribadi</p>
+            <h3>Bloob</h3>
+            <p class="proj__what">Program kecil untuk mempercantik Windows</p>
+            <p class="proj__desc">Panel di tepi atas layar untuk musik, jadwal sholat, file, tangkapan layar, dan kode QR, ditambah taskbar bergaya dock. Dibuat ringan dan tampilannya bisa diganti tema.</p>
+            <p class="proj__tech">Dibuat dengan C++, Windows API</p>
           </div>
         </li>
 
